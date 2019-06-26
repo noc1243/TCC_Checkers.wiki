@@ -54,7 +54,7 @@ Código que carrega o **Jogador** e inicia a **PartidaHumano** entre um **Jogado
 
 ### Variaveis Globais
 Classe que contém variáveis úteis ao longo de vários códigos, como a variável com o valor da representação numeral de um peão, inimigo, etc. no array do **Tabuleiro**.   
-Também contém o tabuleiro inicial de um jogo definido e alguns tabuleiros de teste que podem ser utilizados no teste de módulos diferentes.
+Também contém o tabuleiro inicial de um jogo definido e alguns tabuleiros de teste que podem ser utilizados nos testers de módulos diferentes.
 
 ## Testers
 Além as classes e arquivos principais, também existem arquivos que começam com a palavra **tester**. Esses arquivos foram feitos com a intenção de testar módulos/classes separadas do código. A seguir uma breve descrição dos mesmos:
