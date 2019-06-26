@@ -49,7 +49,7 @@ Classe que cria um jogador humanno que pode fazer jogadas no **Tabuleiro**.
 ### PartidaHumano
 Classe que recebe um **JogadorHumano** e um **Jogador** e executa uma partida entre ambos.
 
-### PartidaEntreHumanEComputador
+### PartidaEntreHumanoEComputador
 Código que carrega o **Jogador** e inicia a **PartidaHumano** entre um **Jogador** e um **JogadorHumano**.
 
 ### Variaveis Globais
