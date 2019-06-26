@@ -35,7 +35,7 @@ Classe que faz toda a parte do algoritmo genético do código. Desde:
 1. Selecionar os **Jogadores**;
 1. Criar as mutações;
 1. Iniciar novos **Campeonatos** a cada nova geração;
-1. Verificar se o algoritmo genético ainda está gerando melhores **Jogadores** a cada geração que passa
+1. Verificar se o algoritmo genético ainda está gerando melhores **Jogadores** a cada geração que passa.
 
 ### Treinamento
 Código que inicia o treinamento dos **Jogadores** ao longo das gerações.
