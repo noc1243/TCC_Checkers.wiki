@@ -44,7 +44,7 @@ Código que inicia o treinamento dos **Jogadores** ao longo das gerações.
 Classe que recebe a lista de **Jogadores** originais e **Jogadores** novos e coloca para competir um "time" contra o outro com a intenção de avaliar se o algoritmo genético está gerando **Jogadores** melhores a cada nova geração.
 
 ### JogadorHumano
-Classe que cria um jogador humanno que pode fazer jogadas no **Tabuleiro**
+Classe que cria um jogador humanno que pode fazer jogadas no **Tabuleiro**.
 
 ### PartidaHumano
 Classe que recebe um **JogadorHumano** e um **Jogador** e executa uma partida entre ambos.
