@@ -50,8 +50,8 @@ Classe que cria um jogador humanno que pode fazer jogadas no **Tabuleiro**
 Classe que recebe um **JogadorHumano** e um **Jogador** e executa uma partida entre ambos.
 
 ### PartidaEntreHumanEComputador
-Código que carrega o **Jogador** e inicia a **PartidaHumano** entre um **Jogadore** e um **JogadorHumano**.
+Código que carrega o **Jogador** e inicia a **PartidaHumano** entre um **Jogador** e um **JogadorHumano**.
 
 ### Variaveis Globais
-Classe que contém variáveis úteis ao longo de vários códigos, como a variável com o número da representação de um peão, inimigo, etc..
+Classe que contém variáveis úteis ao longo de vários códigos, como a variável com o valor da representação numeral de um peão, inimigo, etc. no array do **Tabuleiro**.   
 Também contém o tabuleiro inicial de um jogo definido e alguns tabuleiros de teste que podem ser utilizados no teste de módulos diferentes.
