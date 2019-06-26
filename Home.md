@@ -101,4 +101,4 @@ Código que faz a mesma coisa do tester anterior, mas para um **Jogador** carreg
 
 ### tester_valor_predict_jogador.py
 Código que calcula e mostra o valor de predict que um jogador dá para um **Tabuleiro** solto.
-Código feito para testar a reprodução de um **Jogador**.
+Código feito para testar a a rede neural gerada de um **Jogador**.
