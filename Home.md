@@ -57,7 +57,7 @@ Classe que contém variáveis úteis ao longo de vários códigos, como a variá
 Também contém o tabuleiro inicial de um jogo definido e alguns tabuleiros de teste que podem ser utilizados nos testers de módulos diferentes.
 
 ## Testers
-Além as classes e arquivos principais, também existem arquivos que começam com a palavra **tester**. Esses arquivos foram feitos com a intenção de testar módulos/classes separadas do código. A seguir uma breve descrição dos mesmos:
+Além das classes e arquivos principais, também existem arquivos que começam com a palavra **tester**. Esses arquivos foram feitos com a intenção de testar módulos/classes separadas do código. A seguir uma breve descrição dos mesmos:
 
 ### tester.py
 Código para qualquer teste aleatório feito. Não possui nada definido e pode ser mudada a qualquer momento.
