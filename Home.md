@@ -55,3 +55,50 @@ Código que carrega o **Jogador** e inicia a **PartidaHumano** entre um **Jogado
 ### Variaveis Globais
 Classe que contém variáveis úteis ao longo de vários códigos, como a variável com o valor da representação numeral de um peão, inimigo, etc. no array do **Tabuleiro**.   
 Também contém o tabuleiro inicial de um jogo definido e alguns tabuleiros de teste que podem ser utilizados no teste de módulos diferentes.
+
+### Testers
+Além as classes e arquivos principais, também existem arquivos que começam com a palavra **tester**. Esses arquivos foram feitos com a intenção de testar módulos/classes separadas do código. A seguir uma breve descrição dos mesmos:
+
+**tester.py**
+Código para qualquer teste aleatório feito. Não possui nada definido e pode ser mudada a qualquer momento.
+
+**tester_calcula_movimentos_possiveis.py**
+Código feito para verificar o funcionamento do cálculo de movimentos possíveis do **GerenciadorDeTabuleiros**.
+
+**tester_campeonato.py**
+Código feito para verificar o funcionamento de um campeonato completo com jogadores criados na hora.
+
+**tester_inversao_de_tabuleiro.py**
+Código feito para testar se a inversão de um **Tabuleiro** está funcionando corretamente ou se tem algum problema nesta parte do código.
+
+**tester_movimento_tabuleiro.py**
+Código feito para testar se é possível enviar um **Movimento** para o **Tabuleiro** que funcione caso seja possível ou seja recusado caso seja impossível de realizar.
+
+**tester_multiprocessing.py**
+Código feito para testar toda a parte de multi threading do código. No momento ainda é um código que pode ser muito mudado e sem muitos testes de fato definidos.
+
+**tester_partida.py**
+Código feito para testar a **Partida** entre dois **Jogadores** mostrando jogada a jogada o estado do **Tabuleiro**.
+
+**tester_partida_jogadores_selecionados.py**
+Código feito para testar a **Partida** entre dois **Jogadores** selecionados e ver qual o resultado da partida. Também mostra o estado do **Tabuleiro** jogada a jogada.
+
+**tester_partidas_com_filho.py**
+Código feito para testar se um jogador "filho" está se diferenciando do pai. Ele cria o Pai, gera um filho a partir da classe **SeletorNatural**, coloca os dois pra jogar e mostra o resultado da partida e quantas jogadas levaram.        
+Serve para verificar se uma mutação está sendo efetiva em diferenciar um pai de um filho e para mostrar a quantidade de mutações possíveis geradas a partir do resultado das partidas e o número de rodadas da partida.
+
+**tester_pontuacao_apos_partida.py**
+Código feito para verificar se a pontuação de fit de um **Jogador** foi alterada de forma codizente depois de uma partida.
+
+**tester_reproducao.py**
+Código feito para verificar se a reprodução de um **Jogador** está ocorrendo.
+
+**tester_seleciona_melhor_jogada.py**
+Código feito para testar a jogada escolhida por um **Jogador** criado na hora a partir de um **Tabuleiro** decidido no código. A cada nova jogada que o **Jogador** acha ser a melhor enquanto ainda está no processo de descobrir a melhor, ele printa o **Tabuleiro** decidido e o valor do fit que foi obtido a partir dessa jogada. Não são printados todos os **Tabuleiros** nem seus fits na versão atual.
+
+**tester_seleciona_melhor_jogada_jogador_existente.py**
+Código que faz a mesma coisa do tester anterior, mas para um **Jogador** carregado a partir de um modelo já treinado.
+
+**tester_valor_predict_jogador.py**
+Código que calcula e mostra o valor de predict que um jogador dá para um **Tabuleiro** solto.
+Código feito para testar a reprodução de um **Jogador**.
