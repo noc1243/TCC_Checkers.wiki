@@ -66,7 +66,7 @@ Código para qualquer teste aleatório feito. Não possui nada definido e pode s
 Código feito para verificar o funcionamento do cálculo de movimentos possíveis do **GerenciadorDeTabuleiros**.
 
 ### tester_campeonato.py
-Código feito para verificar o funcionamento de um campeonato completo com jogadores criados na hora.
+Código feito para verificar o funcionamento de um **Campeonato** completo com **Jogadores** criados na hora.
 
 ### tester_inversao_de_tabuleiro.py
 Código feito para testar se a inversão de um **Tabuleiro** está funcionando corretamente ou se tem algum problema nesta parte do código.
