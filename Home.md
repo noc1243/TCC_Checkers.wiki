@@ -16,7 +16,7 @@ Classe que emula uma casa do **Tabuleiro**. Classe feita para que a visualizaç�
 **Atenção: vale notar que a parte numeral de casa está sendo lida como um vetor normal de python, ou seja, ela começa em 0 e vai até 7.**
 
 ### Movimento
-Classe que emula um movimento. Apenas possui duas casas: a **casaInicial** do movimento e a **casaFinal** de um movimento.
+Classe que emula um movimento. Apenas possui duas **Casas**: a **casaInicial** do movimento e a **casaFinal** de um movimento.
 
 ### GerenciadorDeTabuleiros
 Classe auxiliar feita, principalmente, para calcular todos os **Movimentos** possíveis para o **Jogador** dado um **Tabuleiro** inicial.
